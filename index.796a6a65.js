@@ -1,0 +1,2 @@
+function r(r){return parseInt(r.dataset.salary.replace(/\D/g,""),10)}var a,e=document.querySelector("ul");(a=Array.from(e.children)).sort(function(a,e){var t=r(a);return r(e)-t}),a.forEach(function(r){return e.appendChild(r)}),function(a){for(var e=Array.from(a.children),t=[],n=0;n<e.length;n++){var o=e[n];t.push({name:o.dataset.name,position:o.dataset.position,salary:r(o),age:parseInt(o.dataset.age,10)})}}(e);
+//# sourceMappingURL=index.796a6a65.js.map
